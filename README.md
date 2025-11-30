@@ -8,6 +8,9 @@ This project was developed as part of the **Edunet Foundation internship**, a **
 ## 📌 Project Overview  
 This project is a **Steganography and Encryption Tool** that allows users to **securely hide messages inside images** using **Least Significant Bit (LSB) encoding**. Additionally, messages are **encrypted with a password** to ensure data security.
 
+- A secure tool to hide and encrypt secret messages inside images using LSB steganography.              
+- Hide and encrypt sensitive information within images using LSB encoding.
+
 ---
 
 ## 🚀 Features  
